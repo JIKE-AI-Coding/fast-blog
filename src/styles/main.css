@@ -1,0 +1,31 @@
+/**
+ * 全局样式重置与基础样式
+ *
+ * @module main.css
+ */
+
+/* 重置样式 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2a2a2a;          /* 深灰色文字 */
+  background: #F5F7FA;     /* 高对比浅灰背景 */
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
